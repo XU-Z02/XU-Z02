@@ -14,6 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+Hi,I'm XU
 种一棵树最好的时间是十年前，其次是现在。
 研为始，谨以此，持续记录我的编程成长历程。
 已学过的：C，Python，机器学习基础知识，PyTorch.....（还在持续学习中）
